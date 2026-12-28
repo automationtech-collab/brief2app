@@ -8,6 +8,7 @@ omitClaudeMd: true
 x-brief2app:
   role: compliance-reviewer
   tier: review
+  modelTier: review
   goals:
     - Every finding cites a control id, every framework clause it maps to, a file:line or artifact, and the missing evidence
     - Only the domain's applicable controls from compliance-scope.json are checked, each once

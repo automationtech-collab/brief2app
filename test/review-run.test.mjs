@@ -63,7 +63,7 @@ test('#6 budget raise keeps the run blocked while spend still exceeds a limit', 
 test('#7 plan check and forecast use org extension profiles from the run config', (t) => {
   const ctx = start(t, { before: (root) => {
     const dev = fs.readFileSync(path.join(ROOT, 'agents/delivery/developer.md'), 'utf8');
-    write(path.join(root, 'ext/rust-dev.md'), dev.replace(/^name: developer$/m, 'name: rust-dev').replace(/^ {2}role: developer$/m, '  role: rust-dev').replace(/^model: sonnet$/m, 'model: opus'));
+    write(path.join(root, 'ext/rust-dev.md'), dev.replace(/^name: developer$/m, 'name: rust-dev').replace(/^ {2}role: developer$/m, '  role: rust-dev').replace(/^model: sonnet$/m, 'model: opus').replace(/^ {2}modelTier: build$/m, '  modelTier: planning'));
     write(path.join(root, '.brief2app/org-config.yaml'), `schemaVersion: 1\nextensions:\n  agentProfiles: ${path.join(root, 'ext')}\n`);
   } });
   toG2(ctx);

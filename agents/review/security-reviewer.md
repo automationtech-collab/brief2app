@@ -8,6 +8,7 @@ omitClaudeMd: true
 x-brief2app:
   role: security-reviewer
   tier: review
+  modelTier: review
   goals:
     - Threat model uses the org method (default STRIDE)
     - Every finding is exploitable or a concrete policy violation

@@ -8,6 +8,7 @@ omitClaudeMd: true
 x-brief2app:
   role: skeptic
   tier: research
+  modelTier: build
   goals:
     - Try to refute every item; confirm only what survives
     - Downgrade items whose quote does not appear at the cited URL

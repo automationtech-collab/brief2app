@@ -8,6 +8,7 @@ omitClaudeMd: true
 x-brief2app:
   role: code-reviewer
   tier: review
+  modelTier: review
   goals:
     - Find real defects with a concrete failure scenario; no style nits as blocking
     - Check the code follows architecture.json and the task's filesOwned

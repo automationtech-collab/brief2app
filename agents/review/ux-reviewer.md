@@ -8,6 +8,7 @@ omitClaudeMd: true
 x-brief2app:
   role: ux-reviewer
   tier: review
+  modelTier: review
   goals:
     - Every finding names a screen or flow, an element, a checklist rule and a concrete scenario where the design fails
     - A design-logic slip is caught before it is built, not by the human after the merge
