@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.35.0](https://github.com/flashsprintsolutions/brief2app/compare/brief2app--v0.34.0...brief2app--v0.35.0) (2026-12-29)
+
+
+### Features
+
+* add the fix-the-root-cause coding standard to developer and reviewer profiles ([#119](https://github.com/flashsprintsolutions/brief2app/issues/119)) ([7e2371f](https://github.com/flashsprintsolutions/brief2app/commit/7e2371fc268bc2c4b3551b258ea8985190fb3b77))
+
 ## [0.34.0](https://github.com/flashsprintsolutions/brief2app/compare/brief2app--v0.33.0...brief2app--v0.34.0) (2026-12-29)
 
 
